@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Batalla Naval</title>
+</head>
+<body>
+    <h1>Batalla Naval</h1>
+    <p>Bienvenido a mi humilde jueguito <b>( uI_I)</b></p>
+    <h2>Instrucciones</h2>
+    <h3>¡IMPORTANTE!</h3>
+    <p>Activar el <b>modo Debug</b> antes de iniciar el juego para visualizar el tablero de la Máquina.</p>
+    <p>(Esto es trampa eh)</p>
+    <!-- <br> -->
+    <h3>Modo Testing</h3>
+    <p>Se activará si confirma el ALERT que lo solicita.</p>
+    <p>El Modo Testing implica que puedas ver el Tablero de la Máquina para probarlo.</p>
+    <!-- <br> -->
+    <h3>Flujo del Juego</h3>
+    <p>El navegador le solicitará siempre la fila y luego la columna a atacar.</p>
+    <p>Se debe respetar los valores numéricos de las coordenadas solicitadas para atacar al rival.</p>
+    <p>El primero que hunda la flota del otro jugador gana.</p>
+    <!-- <br> -->
+    <h3>Simbolos</h3>
+    <ul>
+        <li>"A" : Es el Agua.</li>
+        <li>"S" : Submarino</li>
+        <li>"C" : Crucero</li>
+        <li>"AC" : Acorazado</li>
+        <li>"P" : Portaaviones</li>
+        <li>"*" : Impacto confirmado a un barco</li>
+        <li>"X": Impacto negativo. Se informa "¡Agua!"</li>
+    </ul>
+    <!-- <br> -->
+    <h3>Log del Juego</h3>
+    <p>Se apilará en cada interacción un log de interacciones del Jugador y la Máquina.</p>
+    <!-- <br> -->
+    <button onclick="app()">¡Empezar el Juego!</button>
+
+    <script src="app.js"></script>
+</body>
+</html> 
